@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+.card-container{
+  background: url(./img/bg7.jpg) no-repeat center center/cover;
+  background-size: 100% 100%;
+  height: auto;
+ 
+}
+
+.card-container h1{
+  text-align: center;
+  padding: 30px 0 10px 0;
+  font-size: 50px;
+  color: #5a5450;
+}
+
+.container{
+  display: flex;
+  gap: 5%;
+  padding: 30px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.card{
+  width: 300px;
+}
+
+.card-img img{
+  width: 100%;
+  height: 300px;
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+  border: 1px solid rgb(48, 19, 19);
+}
+
+.card-body{
+  background-color:#CDC2BB ;
+  padding: 20px;
+  border: 1px solid rgb(48, 19, 19);
+}
+
+.card-body h2{
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-bottom: 10%;
+  color: rgb(37, 16, 16);
+}
+
+.card-body button{
+  background-color: #CDC2BB;
+  color: rgb(37, 16, 16);
+  box-shadow: 6px 5px 5px rgb(71, 41, 41);
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 30%;
+}
+
+.card-body button:hover{
+  background-color: rgb(37, 16, 16);
+  color: #CDC2BB;
+  box-shadow: 6px 5px 5px #5a5450;
+  transition: 1s;
+  cursor: pointer;
+}
+
+.card:hover img{
+  box-shadow: 6px 5px 5px #5a5450;
+  transition: 0.6s;
+}
+
+.card:hover .card-body{
+  box-shadow: 6px 5px 5px #5a5450;
+  transition: 0.6s;
+}
+
+@media(max-width:768px){
+
+  .card-container h1{
+    font-size: 30px;
+  }
+
+  .container{
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+
+  .card{
+    margin-bottom: 30px;
+  }
+}
